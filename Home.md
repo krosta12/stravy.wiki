@@ -1,6 +1,6 @@
 # Stravy veebilehe projekti wiki
 
-Stravy veebilehe projekti rühmatöö tegemisel lähtuvad rühmaliikmed järgnevatest põhimõtetest:\
+Stravy veebilehe projekti rühmatöö tegemisel lähtuvad rühmaliikmed järgnevatest põhimõtetest:
 
 Rühmaliige...
 
