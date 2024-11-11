@@ -2,7 +2,7 @@
 
 Stravy veebilehe projekti rühmatöö tegemisel lähtuvad rühmaliikmed järgnevatest põhimõtetest:
 
-Rühmaliige...
+**Rühmaliige...**
 
 1. teeb oma osa tööst
 2. on kohal rühma kohtumistel
@@ -13,3 +13,9 @@ Rühmaliige...
 7. on kursis tehtud tööde ja tähtaegadega
 
 Rühma suhtluse jaoks eksisteerib messengeri kanal ning ülesannete ära jagamiseks on jagatud Google Sheets tabel, kuhu on võimalik märkida vastav ülesanne, tähtaeg ning selle eest vastutav rühmaliige.
+
+**Praegune  tööjaotus**
+- Kostiantyn: Esitab veebilehe ja repo lingi, tema githubis on kood
+- Tristan: Esitab plaani, Laeb enda kodulehele, teeb stiili
+- Henri: Koostab veeblilehe vahearuande, teeb README.md faili.
+Igaüks korraldab ühe koosoleku ning püüab tegeleda ühe lehega.
