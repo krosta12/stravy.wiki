@@ -17,5 +17,6 @@ Rühma suhtluse jaoks eksisteerib messengeri kanal ning ülesannete ära jagamis
 **Praegune  tööjaotus**
 - Kostiantyn: Esitab veebilehe ja repo lingi, tema githubis on kood
 - Tristan: Esitab plaani, Laeb enda kodulehele, teeb stiili
-- Henri: Koostab veeblilehe vahearuande, teeb README.md faili.
-Igaüks korraldab ühe koosoleku ning püüab tegeleda ühe lehega.
+- Henri: Koostab veeblilehe vahearuande, teeb README.md faili.  
+  
+Lisaks sellele korraldab igaüks ühe koosoleku ning püüab tegeleda ühe lehega.
