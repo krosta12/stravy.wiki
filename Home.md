@@ -59,5 +59,5 @@ Veebileht sisaldab järgmisi kaustu:
   
 ## Autorid
 - [krosta 12](https://github.com/krosta12)
-- [TristanSaraskin](https://github.com/TristanSaraskin)
+- [TristanSharashkin](https://github.com/TristanSharashkin)
 - [henrilipping](https://github.com/henrilipping)
